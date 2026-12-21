@@ -31,6 +31,9 @@ The project covers the complete data journey, starting from raw data ingestion a
 
 This project follows the **Medallion Architecture**, consisting of three layers:
 
+<img width="739" height="447" alt="Data Warehouse Project Architecture-Page-1 drawio" src="https://github.com/user-attachments/assets/a5a90ee8-2234-49b4-9d1e-faaed1b86885" />
+
+
 ### 1. Bronze Layer – Raw Data
 
 - Stores raw data directly from source systems.
